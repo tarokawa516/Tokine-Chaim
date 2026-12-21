@@ -1,0 +1,6 @@
+{
+  "name": "ときねチャイム",
+  "description": "毎時の鳴らす回数に合わせて正時・30分・15分・10分置きなどにやさしいチャイムを鳴らす周期チャイムアプリ。Foreground Serviceによりバックグラウンドでも正確に動作します。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Minimalist Furin bell silhouette for status bar notification -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M12,2C11.17,2 10.5,2.67 10.5,3.5C10.5,3.72 10.55,3.93 10.64,4.12C8.02,4.72 6.2,7.06 6.2,9.85V13.8C6.2,14.68 6.92,15.4 7.8,15.4H11.25V17.45C10.8,17.71 10.5,18.2 10.5,18.75C10.5,19.31 10.8,19.79 11.25,20.05V22H12.75V20.05C13.2,19.79 13.5,19.31 13.5,18.75C13.5,18.2 13.2,17.71 12.75,17.45V15.4H16.2C17.08,15.4 17.8,14.68 17.8,13.8V9.85C17.8,7.06 15.98,4.72 13.36,4.12C13.45,3.93 13.5,3.72 13.5,3.5C13.5,2.67 12.83,2 12,2ZM16.2,13.8H7.8V9.85C7.8,7.53 9.68,5.65 12,5.65C14.32,5.65 16.2,7.53 16.2,9.85V13.8Z" />
+</vector>

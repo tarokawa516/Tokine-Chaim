@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">ときねチャイム</string>
+    <string name="app_subtitle">毎時のやさしい周期チャイム</string>
+
+    <!-- Navigation -->
+    <string name="nav_chime">チャイム</string>
+    <string name="nav_settings">音色・設定</string>
+
+    <!-- Status -->
+    <string name="status_running">バックグラウンド稼働中</string>
+    <string name="status_stopped">停止中</string>
+    <string name="status_quiet_hours">おやすみ時間中</string>
+    <string name="status_next_chime">次のチャイム</string>
+    <string name="status_remaining_prefix">あと</string>
+    <string name="status_inactive_hint">開始すると画面を閉じても正確に鳴ります</string>
+
+    <!-- Actions -->
+    <string name="action_start_service">チャイムを開始</string>
+    <string name="action_stop_service">チャイムを停止</string>
+    <string name="action_preview_chime">試聴</string>
+    <string name="action_test_play">テスト再生</string>
+    <string name="action_allow_notifications">通知を許可する</string>
+
+    <!-- Frequency section -->
+    <string name="section_frequency_title">毎時の鳴らす回数</string>
+    <string name="section_frequency_subtitle">1時間を均等に区切ってやさしいチャイムを鳴らします</string>
+    <string name="section_marks_title">1時間あたりの鳴動タイミング</string>
+    <string name="frequency_times_format">毎時%1$d回</string>
+    <string name="frequency_interval_format">%1$d分おき</string>
+    <string name="frequency_hourly_label">正時のみ</string>
+
+    <!-- Notification permission banner -->
+    <string name="notification_permission_title">通知の許可をおすすめします</string>
+    <string name="notification_permission_body">Foreground Service の稼働状況や次の鳴動時刻を通知バーに表示できます。</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notification_channel_name">周期チャイム稼働ステータス</string>
+    <string name="notification_channel_desc">バックグラウンドで周期チャイムを正確に鳴らすための常駐通知です</string>
+    <string name="notification_title_active">ときねチャイム 稼働中</string>
+    <string name="notification_text_next">次のチャイム %1$s（毎時%2$d回・%3$s）</string>
+    <string name="notification_text_quiet">おやすみ時間中・次の鳴動 %1$s（毎時%2$d回）</string>
+    <string name="notification_action_preview">試聴</string>
+    <string name="notification_action_stop">停止</string>
+
+    <!-- Settings Screen -->
+    <string name="section_tone_title">やさしい音色</string>
+    <string name="section_tone_subtitle">耳に心地よい倍音で合成されたチャイム音</string>
+    <string name="section_playback_title">音量と鳴り方</string>
+    <string name="label_volume">チャイム音量</string>
+    <string name="label_hourly_accent">正時（00分）のアクセント</string>
+    <string name="desc_hourly_accent">00分だけ少し豊かな和音で時をお知らせします</string>
+    <string name="label_vibration">やさしい振動を添える</string>
+    <string name="desc_vibration">チャイムと同時に控えめな振動を鳴らします</string>
+
+    <!-- Quiet Hours -->
+    <string name="section_quiet_hours_title">おやすみ時間</string>
+    <string name="desc_quiet_hours">指定した時間帯は音と振動を控え、サービスは待機します</string>
+    <string name="label_quiet_start">開始時刻</string>
+    <string name="label_quiet_end">終了時刻</string>
+
+    <!-- Tone names & descriptions -->
+    <string name="tone_furin_name">風鈴</string>
+    <string name="tone_furin_desc">澄んだ高音がやさしく広がる硝子風鈴の響き</string>
+    <string name="tone_mokkin_name">木琴</string>
+    <string name="tone_mokkin_desc">ぬくもりのある丸い木質の五度ハーモニー</string>
+    <string name="tone_orin_name">おりん</string>
+    <string name="tone_orin_desc">静かに余韻が溶け込む穏やかな瞑想ベル</string>
+    <string name="tone_shizuku_name">しずく</string>
+    <string name="tone_shizuku_desc">水面に波紋が広がるような柔らかな三音アルペジオ</string>
+
+    <!-- History & Background Info -->
+    <string name="section_history_title">最近の鳴動記録</string>
+    <string name="history_empty_title">まだ鳴動記録はありません</string>
+    <string name="history_empty_body">チャイムを開始するか試聴すると、ここに時刻が記録されます。</string>
+    <string name="history_type_scheduled">定時チャイム</string>
+    <string name="history_type_hourly">正時チャイム</string>
+    <string name="history_type_preview">テスト再生</string>
+    <string name="background_info_title">バックグラウンド動作</string>
+    <string name="background_info_body">Foreground Service により、アプリを閉じた状態やスリープ中でも時刻ズレを防いで正確に鳴動します。</string>
+
+    <!-- Accessibility content descriptions -->
+    <string name="cd_chime_dial">周期チャイムの60分時計ダイヤル</string>
+    <string name="cd_preview_button">チャイムを試聴</string>
+    <string name="cd_sound_banner">風鈴と音の波紋を描いた静かな和風イラスト</string>
+    <string name="cd_decrease_hour">1時間戻す</string>
+    <string name="cd_increase_hour">1時間進める</string>
+</resources>
